@@ -53,20 +53,20 @@ The following preprocessing steps were performed:
  ## ⚙️ Feature Engineering
 
 Additional features created:
-🔹 Travel Time
+- 🔹 Travel Time
 Calculated delivery duration between order and shipping dates.
-🔹 Shipping Efficiency
+- 🔹 Shipping Efficiency
 Estimated operational efficiency using:
 ```python
 Shipping_Efficiency = Sales / (Travel Time + 1)
 ```
-🔹 Sales Category
+- 🔹 Sales Category
 Categorized sales into:
 - Low
 - Medium
 - High
 - Very High
-🔹 Delivery Type
+-🔹 Delivery Type
 Classified deliveries as:
 - Fast
 - Slow
